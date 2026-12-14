@@ -1,0 +1,7 @@
+{
+  "name": "hayati-push",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "kv_namespaces": [{ "binding": "SUBS", "f5241ce15db544ac9a54f5dbadb1cb74": "ID_HERE" }],
+  "triggers": { "crons": ["* * * * *"] }
+}
